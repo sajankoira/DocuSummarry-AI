@@ -1,0 +1,6 @@
+{
+  "name": "DocuSummary AI",
+  "description": "An AI-powered agent that quickly summarizes your PDF documents. Upload any PDF and get a clear, concise summary automatically.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
